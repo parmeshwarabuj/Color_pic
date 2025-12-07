@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="main">
+
+        <textarea name="" id="textarea" placeholder="Write text here"></textarea>
+        <div id="change">
+            <div id="first">
+                <h2>Background color change</h2>
+                <button class="btn-color " style="background-color: red;" onclick="changeBgcolor('red')"></button>
+                <button class="btn-color" style="background-color: blue;" onclick="changeBgcolor('blue')"></button>
+                <button class="btn-color" style="background-color: black;" onclick="changeBgcolor('black')"></button>
+                <button class="btn-color" style="background-color: green;" onclick="changeBgcolor('green')"></button>
+                <button class="btn-color" style="background-color: yellow;" onclick="changeBgcolor('yellow')"></button>
+            </div>
+            <div id="second">
+                <h2>Text color change</h2>
+                <button class="btn-color " style="background-color: red;" onclick="changetextcolor('red')"></button>
+                <button class="btn-color" style="background-color: blue;" onclick="changetextcolor('blue')"></button>
+                <button class="btn-color" style="background-color: black;" onclick="changetextcolor('black')"></button>
+                <button class="btn-color" style="background-color: green;" onclick="changetextcolor('green')"></button>
+                <button class="btn-color" style="background-color: yellow;"
+                    onclick="changetextcolor('yellow')"></button>
+            </div>
+            <div id="third">
+                <h2>Font Style Change</h2>
+                <button class="font-style" style="font-style: italic;"
+                    onclick="changefontstyle('italic')">Italic</button>
+                <button class="font-style" style="font-style: oblique;"
+                    onclick="changefontstyle('oblique')">Oblique</button>
+                <button class="font-style" style="font-style: inherit;"
+                    onclick="changefontstyle('inherit')">Inherit</button>
+                <button class="font-style" style="font-style: unset;" onclick="changefontstyle('unset')">Unset</button>
+                <button class="font-style" style="font-style: normal;"
+                    onclick="changefontstyle('normal')">Noraml</button>
+            </div>
+            <div id="four">
+                <h2>Font Family Change</h2>
+                <button class="font_family" style="font-family: 'Times New Roman', Times, serif;"
+                    onclick="changefontfamily( 'Times New Roman')">Hello</button>
+                <button class="font_family" style="font-family: Verdana, Geneva, Tahoma, sans-serif;"
+                    onclick="changefontfamily('Verdana')">Hello</button>
+                <button class="font_family" style="font-family: Arial, Helvetica, sans-serif;"
+                    onclick="changefontfamily('Arial')">Hello</button>
+                <button class="font_family"
+                    style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"
+                    onclick="changefontfamily('Franklin')">Hello</button>
+                <button class="font_family"
+                    style="font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;"
+                    onclick="changefontfamily('system-ui')">Hello</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

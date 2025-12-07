@@ -1,0 +1,70 @@
+body{
+    background-image: url('background.png');
+}
+#textarea{
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+    font-size: 18px;
+    padding: 5px;
+    font-family: sans-serif;
+    border: none;
+    
+}
+textarea{
+    border: none;
+}
+.btn-color{
+    border-radius: 50px;
+    width:30px;
+    height:30px;
+    border: none;
+}
+#main{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+    gap: 10px;
+
+}
+#first{
+    border: 3px solid rgba(224, 224, 233, 0.658);
+    padding: 10px;
+    gap: 10px;
+    border-radius: 5px;
+     margin-bottom: 10px;
+   
+   
+}
+#second{
+    border: 3px solid rgba(224, 224, 233, 0.658);
+    padding: 10px;
+    gap: 10px;
+    border-radius: 5px;
+     margin-bottom: 10px;
+    
+}
+button{
+    border: none;
+    cursor: pointer;
+}
+#third{
+      border: 3px solid rgba(224, 224, 233, 0.658);
+    padding: 10px;
+    gap: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+#four{
+      border: 3px solid rgba(224, 224, 233, 0.658);
+    padding: 10px;
+    gap: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+#change{
+padding: 10px;
+column-gap: 10px;
+}
